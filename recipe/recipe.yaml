@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: std-uritemplate
-  version: "2.0.13"
+  version: "2.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/std_uritemplate-${{ version }}.tar.gz
-  sha256: acdb8df280986572572a438877a90a243136042a7379152d3b2e05bd6507f989
+  sha256: 421de09a42aae0f7113cb04f720a4dbdbf21dce3eb28cc4937b0cb76f1e1f350
 
 build:
   number: 0
